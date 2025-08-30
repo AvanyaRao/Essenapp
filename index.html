@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>FoodAPP</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OM – Veg Indian Foods in Germany</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <div class="om-logo">
+        
+        <span class="om-text">OM</span>
+      </div>
+    </div>
+    <p class="tagline">Authentic Vegetarian Indian Foods in Germany | Authentische vegetarische indische Küche in Deutschland</p>
+  </header>
+
+  <main>
+    <section class="founder">
+      <p>Founder: <b>AvanyaKiran</b></p>
+    </section>
+
+    <section class="controls">
+      <input type="text" id="search" placeholder="Search for food..." oninput="filterItems()">
+      <select id="sort" onchange="sortItems()">
+        <option value="">Sort by</option>
+        <option value="price-asc">Price ↑</option>
+        <option value="price-desc">Price ↓</option>
+        <option value="category">Category</option>
+      </select>
+    </section>
+
+    <section class="menu" id="menu-section">
+      <h2>Speisekarte</h2>
+
+      <!-- Pizza Category -->
+      <h3 class="category" data-category="Pizza">Pizza</h3>
+      <div class="menu-items" id="pizza">
+        <div class="item-card" data-category="Pizza" data-name="Veg Pizza" data-price="8.50">
+          <h3>🍕 Veg Pizza</h3>
+          <p class="price">€8.50</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+
+        <div class="item-card" data-category="Pizza" data-name="Cheese Burst Pizza" data-price="9.50">
+          <h3>🧀 Cheese Burst Pizza</h3>
+          <p class="price">€9.50</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+
+        <div class="item-card" data-category="Pizza" data-name="Veg Burger" data-price="6.50">
+          <h3>🍔 Veg Burger</h3>
+          <p class="price">€6.50</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+      </div>
+
+      <!-- Street Food Category -->
+      <h3 class="category" data-category="Street Food">Street Food</h3>
+      <div class="menu-items" id="streetfood">
+        <div class="item-card" data-category="Street Food" data-name="Pani Puri" data-price="5.00">
+          <h3>Pani Puri</h3>
+          <p class="price">€5.00</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+
+        <div class="item-card" data-category="Street Food" data-name="Pav Bhaji" data-price="7.50">
+          <h3>Pav Bhaji</h3>
+          <p class="price">€7.50</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+
+        <div class="item-card" data-category="Street Food" data-name="Bhel Puri" data-price="6.00">
+          <h3>Bhel Puri</h3>
+          <p class="price">€6.00</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+
+        <div class="item-card" data-category="Street Food" data-name="Gobi 65" data-price="5.50">
+          <h3>Gobi 65</h3>
+          <p class="price">€5.50</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+      </div>
+
+      <!-- Curries Category -->
+      <h3 class="category" data-category="Curries">Curries</h3>
+      <div class="menu-items" id="curries">
+        <div class="item-card" data-category="Curries" data-name="Veg Curry" data-price="10.00">
+          <h3>Veg Curry</h3>
+          <p class="price">€10.00</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+
+        <div class="item-card" data-category="Curries" data-name="Paneer Tikka" data-price="10.50">
+          <h3>Paneer Tikka</h3>
+          <p class="price">€10.50</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+
+        <div class="item-card" data-category="Curries" data-name="Butter Naan" data-price="3.50">
+          <h3>Butter Naan</h3>
+          <p class="price">€3.50</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+
+        <div class="item-card" data-category="Curries" data-name="Mixed Veg Curry" data-price="9.50">
+          <h3>Mixed Veg Curry</h3>
+          <p class="price">€9.50</p>
+          <div class="quantity">
+            <label>Qty:</label>
+            <input type="number" min="0" value="0" class="qty-input">
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Cart Section -->
+    <section class="cart">
+      <h2>🛒 Your Cart</h2>
+      <ul id="cart-items"></ul>
+      <p class="total">Total: €<span id="cart-total">0.00</span></p>
+      <button class="pay-btn" onclick="showCheckoutForm()">💳 Checkout</button>
+    </section>
+
+    <!-- Checkout Form Modal -->
+    <div id="checkout-modal" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeCheckoutForm()">&times;</span>
+        <h3>Checkout</h3>
+        <form id="checkout-form">
+          <label>Name:</label>
+          <input type="text" id="customer-name" required>
+          <label>Email:</label>
+          <input type="email" id="customer-email" required>
+          <label>Address:</label>
+          <textarea id="customer-address" required></textarea>
+          <label>Payment Method:</label>
+          <select id="payment-method">
+            <option>Credit Card</option>
+            <option>PayPal</option>
+            <option>Cash on Delivery</option>
+          </select>
+          <button type="submit">Confirm Order</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Contact Us Section -->
+    <section class="contact-us">
+      <h2>📞 Contact Us</h2>
+      <p>Email: <a href="mailto:omfood@germany.com">omfood@germany.com</a></p>
+      <p>Phone: <a href="tel:+491234567890">+49 123 456 7890</a></p>
+      <p>Address: OM Veg Foods, Berlin, Germany</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><span class="brand">OM</span> – Vegetarian Indian Foods in Germany | Founder: AvanyaKiran | © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
